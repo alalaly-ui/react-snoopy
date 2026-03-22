@@ -5,7 +5,7 @@ function Sidebar() {
     const [categories, setCategories] = useState([]);
 
     useEffect(() => {
-        fetch("http://localhost:5000/api/categories")
+        fetch("https://react-snoopy-backend.onrender.com/api/categories")
             .then((res) => res.json())
             .then((data) => {
                 setCategories(data);

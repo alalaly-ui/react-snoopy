@@ -1,0 +1,104 @@
+/* ================== GLOBAL STYLING ================== */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================== LOGO ================== */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ================== CARD STYLING ================== */
+.card {
+  border: none;
+  border-radius: 10px;
+  padding: 2em;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ================== NAVBAR ================== */
+.navbar {
+  margin-bottom: 20px;
+}
+
+/* ================== FORM CONTROLS ================== */
+input.form-control,
+select.form-select,
+textarea.form-control {
+  background-color: #fff;
+  color: black;
+  border-color: #ced4da;
+}
+
+/* ================== BUTTONS ================== */
+button {
+  border-radius: 6px;
+}
+
+/* ================== ROW & SPACING ================== */
+.row {
+  margin-bottom: 20px;
+}
+
+/* ================== PAGE SPACING ================== */
+.main-content {
+  padding: 20px;
+  min-height: 90vh;
+}
+
+/* ================== WISHLIST / ADD TO CART BUTTONS ================== */
+.btn-wishlist {
+  width: 100%;
+  margin-top: 0.5em;
+}
+
+/* Header & Footer custom colors */
+header, footer {
+  background-color: yellow !important;  /* override Bootstrap bg-dark */
+  color: black !important;              /* override Bootstrap text-white */
+  text-align: center;
+}
+
+/* Ensure links and icons inside header/footer are black */
+header a, footer a, header i, footer i {
+  color: black !important;
+}
+
+/* Optional: hover effect for icons/links */
+header a:hover, footer a:hover, header i:hover, footer i:hover {
+  color: #333 !important;
+}

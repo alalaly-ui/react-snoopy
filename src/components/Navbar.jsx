@@ -16,7 +16,7 @@ const Navbar = () => {
       <nav className="navbar navbar-expand-lg navbar-light bg-light d-none d-lg-block shadow-sm">
         <div className="container">
           <NavLink className="navbar-brand fw-bold" to="/">
-            Aly's Flower Crochets
+            Beagle Post
           </NavLink>
 
           <button
